@@ -7,7 +7,7 @@
 - `index.html`: 홈페이지 화면
 - `editor.html`: 상품 편집기 (https://really-husband.github.io/editor.html)
 - `dm-prompt.md`: 뮤즈(메타 AI)에 붙여넣을 자동 DM 문구
-- `profile.jpg`: 프로필 사진. 아직 없어요. 이 이름으로 올리면 자동으로 보여요. (없을 때는 자동차 그림이 대신 보여요)
+- `profile.jpg`: 프로필 사진. 인스타 사진을 바꾸면 같은 이름으로 새 사진을 올려요. (자동으로 바뀌지는 않아요)
 
 ## 상품 추가 방법 1: Claude에게 부탁하기 (제일 쉬움)
 1. 쿠팡 파트너스에서 상품의 「블로그용 태그」 HTML을 복사해요.
