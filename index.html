@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>really_husband</title>
+<meta name="description" content="테슬라 타는 신혼부부 really_husband 영상 속 제품 모음">
+<meta name="theme-color" content="#174a4e">
+<link rel="icon" href="profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@600;700&display=swap">
+<style>
+  :root{
+    color-scheme:light;
+    --bg:#e8ecee; --card:#ffffff; --ink:#122325; --sub:#55666a; --line:#cdd6d9;
+    --paint:#174a4e; --lamp:#ffd68a;
+    --num:"Saira Semi Condensed","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
+       background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--paint);outline-offset:3px}
+  .wrap{max-width:480px;margin:0 auto;padding:0 18px calc(44px + env(safe-area-inset-bottom,0px))}
+
+  /* 맨 위 그림: 저녁 도로를 달리는 차 (직접 그린 그림) */
+  .scene{overflow:hidden;background:linear-gradient(#174a4e 0,#3f7f80 38%,#a9c9c2 62%)}
+  .scene svg{display:block;width:100%;max-width:480px;margin:0 auto;overflow:visible}
+
+  /* 프로필 */
+  .profile{text-align:center;position:relative;margin-top:-54px}
+  .ring{width:116px;height:116px;margin:0 auto;border-radius:50%;padding:7px;
+        background:repeating-conic-gradient(from -1deg,var(--ink) 0 2deg,#fff 2deg 10deg);border:2px solid #fff}
+  .ring-inner{width:100%;height:100%;border-radius:50%;background:#fff;padding:3px}
+  .avatar{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#d5dee0}
+  .avatar-fallback{width:100%;height:100%;border-radius:50%;background:var(--paint);color:#fff;display:none;
+        align-items:center;justify-content:center}
+  .avatar-fallback svg{width:52px;height:52px}
+  .handle{display:inline-flex;align-items:center;gap:7px;margin-top:10px;min-height:44px;font:700 25px/1.1 var(--num);
+          color:var(--ink);text-decoration:none}
+  .handle svg{width:20px;height:20px}
+  .bio{color:var(--sub);font-size:15px;word-break:keep-all;text-wrap:balance}
+  .btns{display:flex;gap:8px;justify-content:center;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 20px;border-radius:8px;
+       font:600 15px/1 inherit;font-family:inherit;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+  .btn.primary{background:var(--ink);color:#fff}
+  .mail{margin-top:8px;font-size:14px;color:var(--sub)}
+  .mail b{display:inline-block;padding:10px 0;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+  /* 검색: 번호판 모양 */
+  .section-title{display:flex;justify-content:space-between;align-items:baseline;margin:26px 2px 10px;scroll-margin-top:14px}
+  .section-title h2{font-size:20px;letter-spacing:-.02em}
+  .section-title span{font-size:14px;color:var(--sub)}
+  .search{display:flex;height:58px;border:2px solid var(--ink);border-radius:10px;background:var(--card);overflow:hidden}
+  .search:focus-within{box-shadow:0 0 0 3px rgba(23,74,78,.3)}
+  .search svg{flex:0 0 46px;width:46px;height:100%;padding:0 13px;background:var(--paint);color:#fff}
+  .search input{flex:1;min-width:0;border:0;padding:0 14px;background:transparent;color:var(--ink);font:inherit;font-size:16px;outline:none;-webkit-appearance:none;appearance:none}
+  .search input::placeholder{color:#64757a}
+
+  /* 상품 */
+  .list{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+  .item{display:flex;align-items:center;gap:13px;background:var(--card);border-radius:12px;padding:11px;
+        text-decoration:none;color:inherit;transition:transform .12s}
+  .item:active{transform:scale(.985)}
+  .thumb{flex:0 0 76px;width:76px;height:76px;border-radius:8px;background:#dfe6e8;overflow:hidden;
+         display:flex;align-items:center;justify-content:center;font:700 32px/1 var(--num);color:var(--paint)}
+  .thumb img{width:100%;height:100%;object-fit:cover}
+  .thumb img.banner{object-position:50% 24%;transform:scale(1.15)}
+  .info{flex:1;min-width:0}
+  .plate{display:inline-block;min-width:40px;text-align:center;font:700 17px/1 var(--num);padding:4px 8px 4px 11px;margin-bottom:5px;
+         border:1.5px solid var(--ink);border-radius:5px;background:linear-gradient(90deg,var(--paint) 5px,#fff 5px)}
+  .info .name{font-size:15px;font-weight:600;line-height:1.4;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;
+              -webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .info .memo{font-size:13px;color:var(--sub);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .go{flex:0 0 auto;font-size:13px;font-weight:700;color:#fff;background:var(--paint);border-radius:7px;padding:9px 10px}
+  .all{width:100%;margin-top:12px}
+  .empty{text-align:center;color:var(--sub);font-size:15px;padding:30px 12px;word-break:keep-all}
+  .item.hit{box-shadow:0 0 0 2px var(--ink) inset}
+
+  .disclosure{margin-top:30px;font-size:13px;color:var(--sub);text-align:center;line-height:1.6}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;white-space:nowrap;
+         background:var(--ink);color:#fff;font-size:14px;padding:11px 17px;border-radius:8px;transition:.2s;pointer-events:none}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="scene" aria-hidden="true">
+  <svg viewBox="0 0 480 216">
+    <defs>
+      <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#ffd68a" stop-opacity=".85"/><stop offset="1" stop-color="#ffd68a" stop-opacity="0"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f6668"/><stop offset="1" stop-color="#123437"/></linearGradient>
+      <clipPath id="body"><path d="M127 138C122 121 125 106 136 99C152 80 177 66 209 64C242 62 264 74 287 94C315 97 341 103 351 114C357 122 357 132 353 138Z"/></clipPath>
+      <clipPath id="win"><path d="M219 73C240 72 256 81 271 95L219 97Z"/></clipPath>
+    </defs>
+    <circle cx="392" cy="66" r="25" fill="#ffe6b5"/>
+    <path d="M-1200 104C-900 60-700 110-420 84S-120 60 20 92S230 62 330 88S520 58 700 90S1100 60 1700 100V150H-1200Z" fill="#7fada8"/>
+    <path d="M-1200 122C-800 92-500 128-200 112S120 98 250 118S480 98 640 116S1200 100 1700 120V150H-1200Z" fill="#4c8584"/>
+    <path d="M-1200 134H1700V230H-1200Z" fill="#263b3e"/>
+    <path d="M-1200 134H1700V138H-1200Z" fill="#dfe8e6"/>
+    <path d="M-1190 184H1700" stroke="#e8ecee" stroke-width="5" stroke-dasharray="58 38"/>
+    <path d="M349 116L600 100V170L352 128Z" fill="url(#beam)"/>
+    <ellipse cx="240" cy="158" rx="124" ry="6" fill="#142628"/>
+    <!-- 신혼여행 차처럼 뒤에 매단 깡통 -->
+    <g fill="none" stroke="#dfe8e6" stroke-width="1.4"><path d="M130 138Q112 142 101 151M130 138Q100 140 76 152"/></g>
+    <g fill="#ffd68a"><rect x="88" y="148" width="15" height="10" rx="2" transform="rotate(-8 95 153)"/><rect x="62" y="148" width="15" height="10" rx="2" transform="rotate(7 69 153)"/></g>
+    <g clip-path="url(#body)">
+      <path d="M110 50H370V145H110Z" fill="#f7f9f9"/>
+      <path d="M110 119C190 111 290 112 370 121V145H110Z" fill="#bccacc"/>
+      <path d="M110 133H370V145H110Z" fill="#2f4447"/>
+      <path d="M120 103L143 101L139 109L122 111Z" fill="#d8503f"/>
+      <path d="M326 106L360 113V121L338 116Z" fill="#ffd68a"/>
+    </g>
+    <path d="M152 97C166 83 187 74 211 73L212 97Z" fill="url(#glass)"/>
+    <path d="M219 73C240 72 256 81 271 95L219 97Z" fill="url(#glass)"/>
+    <g clip-path="url(#win)">
+      <path d="M221 100C221 91 239 91 240 100Z" fill="#e8ecee"/><circle cx="231" cy="86" r="6" fill="#f0c6a5"/><path d="M224 92C221 78 229 76 235 80C231 82 229 85 229 92Z" fill="#3a2a24"/>
+      <path d="M240 100C240 92 257 92 258 100Z" fill="#ffd68a"/><circle cx="249" cy="88" r="6" fill="#f0c6a5"/><path d="M243 88C242 80 250 78 255 84C250 84 247 85 246 89Z" fill="#1d1a19"/>
+    </g>
+    <path d="M215 98V131M222 105H233M160 105H171" stroke="#8fa2a5" stroke-width="1.6" stroke-linecap="round"/>
+    <g><circle cx="172" cy="139" r="22" fill="#263b3e"/><circle cx="172" cy="139" r="18" fill="#101c1e"/><circle cx="172" cy="139" r="11.5" fill="#cfd9db"/><path d="M172 128V150M161 139H183M164 131L180 147M180 131L164 147" stroke="#4d6266" stroke-width="2"/></g>
+    <g><circle cx="311" cy="139" r="22" fill="#263b3e"/><circle cx="311" cy="139" r="18" fill="#101c1e"/><circle cx="311" cy="139" r="11.5" fill="#cfd9db"/><path d="M311 128V150M300 139H322M303 131L319 147M319 131L303 147" stroke="#4d6266" stroke-width="2"/></g>
+  </svg>
+</div>
+<div class="wrap">
+
+  <header class="profile">
+    <div class="ring"><div class="ring-inner">
+      <img class="avatar" id="avatar" alt="프로필 사진">
+      <div class="avatar-fallback" id="avatarFallback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12l2-5.2A2 2 0 0 1 7.900 5.500h8.200A2 2 0 0 1 18 6.800L20 12v6h-3v-2H7v2H4zM4 12h16M7 14h1.500M15.500 14H17"/></svg></div>
+    </div></div>
+    <a class="handle" id="handle" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      <span id="handleText"></span>
+    </a>
+    <p class="bio" id="bio"></p>
+    <div class="btns">
+      <a class="btn primary" id="igBtn" target="_blank" rel="noopener">인스타그램</a>
+      <a class="btn" id="mailBtn">협업 문의</a>
+    </div>
+    <p class="mail">협업 메일 · <b id="mailText"></b></p>
+  </header>
+
+  <div class="section-title">
+    <h2>영상 속 제품</h2>
+    <span id="count"></span>
+  </div>
+  <label class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" inputmode="search" placeholder="번호나 상품명으로 찾기 (예: 12)">
+  </label>
+  <div class="list" id="list"></div>
+  <button class="btn all" id="allBtn" style="display:none">전체 제품 보기</button>
+
+  <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로,<br>이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+  // 항상 최신 상품 목록을 불러오도록 매번 새로 받기
+  const ds = document.createElement("script");
+  ds.src = "data.js?v=" + Date.now();
+  ds.onload = start;
+  document.head.appendChild(ds);
+function start(){
+  const S = window.SITE || {};
+  const P = (window.PRODUCTS || []).slice().sort((a,b)=> Number(b.no) - Number(a.no)); // 최신 번호가 위로
+  const igUrl = "https://www.instagram.com/" + S.instagram + "/";
+  const $ = id => document.getElementById(id);
+
+  // 프로필
+  $("handle").href = igUrl; $("igBtn").href = igUrl;
+  $("handleText").textContent = S.instagram;
+  $("bio").textContent = S.bio || "";
+  $("mailText").textContent = S.email;
+  $("mailBtn").href = "mailto:" + S.email;
+  const av = $("avatar");
+  av.onerror = () => { av.style.display = "none"; $("avatarFallback").style.display = "flex"; };
+  av.src = S.profileImage || "profile.jpg";
+
+  // 메일 길게 누르기 대신 탭하면 복사
+  $("mailText").style.cursor = "pointer";
+  $("mailText").onclick = () => {
+    navigator.clipboard && navigator.clipboard.writeText(S.email).then(()=>toast("메일 주소를 복사했어요"));
+  };
+  function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1600); }
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  let exact = null;
+  function render(q){
+    q = (q || "").trim().toLowerCase().replace(/번$/,"");
+    const isNum = /^\d+$/.test(q);
+    let items = P;
+    if (q) items = P.filter(p => isNum ? (exact ? String(p.no) === q : String(p.no) === q || String(p.no).startsWith(q))
+                                       : (p.name + " " + (p.memo||"")).toLowerCase().includes(q));
+    $("count").textContent = "총 " + P.length + "개";
+    if (!items.length){ $("list").innerHTML = '<p class="empty">' + (P.length ? "찾는 제품이 없어요. 번호를 다시 확인해 주세요." : "첫 제품을 준비하고 있어요. 곧 번호와 함께 올라와요.") + '</p>'; return; }
+    $("list").innerHTML = items.map(p => `
+      <a class="item ${isNum && String(p.no)===q ? "hit":""}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored" data-no="${esc(p.no)}" data-name="${esc(p.name)}">
+        <div class="thumb">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" class="${/affiliate\/banner/.test(p.image)?"banner":""}" onerror="this.replaceWith('${esc(Number(p.no))}')">` : esc(p.no)}</div>
+        <div class="info">
+          <span class="plate">${esc(p.no)}</span>
+          <div class="name">${esc(p.name)}</div>
+          ${p.memo ? `<div class="memo">${esc(p.memo)}</div>` : ""}
+        </div>
+        <span class="go">쿠팡 ›</span>
+      </a>`).join("");
+  }
+  $("q").addEventListener("input", e => { exact = null; $("allBtn").style.display="none"; render(e.target.value); });
+
+  // 주소 뒤에 #12 를 붙이면 12번 상품 하나만 보여줘요 (예: 내주소/#12)
+  function fromHash(){
+    const h = decodeURIComponent(location.hash.slice(1)).replace(/번$/,"").trim();
+    exact = /^\d+$/.test(h) ? h : null;
+    $("q").value = "";
+    $("allBtn").style.display = exact && P.length ? "flex" : "none";
+    render(exact || "");
+    if (exact) document.querySelector(".section-title").scrollIntoView({block:"start"});
+  }
+  $("allBtn").onclick = () => { history.replaceState(null,"",location.pathname); fromHash(); };
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+
+  // ---- 방문/클릭 통계 (GoatCounter, 쿠키 없음) ----
+  if (S.goatcounter) {
+    const from = location.hash ? "DM링크 #" + decodeURIComponent(location.hash.slice(1)) : "프로필 링크";
+    window.goatcounter = { no_onload: true };
+    const gc = document.createElement("script");
+    gc.async = true; gc.src = "https://gc.zgo.at/count.js";
+    gc.dataset.goatcounter = "https://" + S.goatcounter + ".goatcounter.com/count";
+    gc.onload = () => {
+      window.goatcounter.count({ path: "/", title: "홈페이지 방문" });
+      window.goatcounter.count({ path: "유입: " + from, title: from, event: true });
+    };
+    document.head.appendChild(gc);
+    $("list").addEventListener("click", e => {
+      const a = e.target.closest("a.item"); if (!a || !window.goatcounter || !window.goatcounter.count) return;
+      window.goatcounter.count({ path: "상품 " + a.dataset.no + "번 클릭", title: a.dataset.name, event: true });
+    });
+  }
+}
+</script>
+</body>
+</html>
