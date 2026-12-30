@@ -19,4 +19,5 @@ window.SITE = {
 };
 
 window.PRODUCTS = [
+  { no: 1, name: "테슬라 호환 TPE 풀커버 카매트 (모델YL, 블랙)", link: "https://link.coupang.com/a/jURsXqsIi4", image: "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/eb41/6894557037de6dccdfdd7c0d77758dd6dbe0ecf2a38a79003de58e00f0c0.jpg", memo: "" }
 ];
