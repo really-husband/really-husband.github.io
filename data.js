@@ -19,5 +19,7 @@ window.SITE = {
 };
 
 window.PRODUCTS = [
-  { no: 1, name: "테슬라 호환 TPE 풀커버 카매트 (모델YL, 블랙)", link: "https://link.coupang.com/a/jURsXqsIi4", image: "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/eb41/6894557037de6dccdfdd7c0d77758dd6dbe0ecf2a38a79003de58e00f0c0.jpg", memo: "" }
+  { no: 1, name: "테슬라 호환 TPE 풀커버 카매트 (모델YL, 블랙)", link: "https://link.coupang.com/a/jURsXqsIi4", image: "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/eb41/6894557037de6dccdfdd7c0d77758dd6dbe0ecf2a38a79003de58e00f0c0.jpg", memo: "" },
+  { no: 2, name: "자동차 휠 복원 알루미늄 퍼티 (휠 긁힘·스크래치용)", link: "https://link.coupang.com/a/jYvNdTXIQL", image: "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/020e/66f5c84641ababa5b474f1668c7193ea5a70efd02da6f92c18145931a9a4.jpg", memo: "" },
+  { no: 3, name: "미라클딥프로 차량 플라스틱 복원제 세트 (라이트그레이)", link: "https://link.coupang.com/a/jYvKLb3lgO", image: "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/8d48/9f9820571cc65224eed935d0968177d9b43aaf190faceca7fdab9db15b7e.jpg", memo: "복원제+커버링테이프+수건+사포" }
 ];
