@@ -14,7 +14,7 @@ window.SITE = {
   name: "really husband",
   bio: "테슬라 타는 신혼부부의 차 이야기 🚗 영상 속 제품은 번호로 찾아보세요",
   email: "maryone12@naver.com",
-  profileImage: "profile.jpg",
+  profileImage: "profile.jpg?v=2",
   goatcounter: ""   // 방문 통계(GoatCounter) 코드. 예: "reallyhusband"
 };
 
